@@ -1,0 +1,41 @@
+name: "Question"
+description: "Задать вопрос по работе продукта"
+title: "[Question]: "
+labels: ["question", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Важно**: Если ваш вопрос не требует погружения в код или данные, пожалуйста, сначала напишите в общий чат — возможно, ответ там можно получить быстрее.
+  - type: textarea
+    id: question
+    attributes:
+      label: "Ваш вопрос"
+      description: "Сформулируйте вопрос как можно конкретнее."
+      placeholder: "Например: 'Как правильно настроить параметр X для сценария Y?'"
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "Приоритет"
+      options:
+        - "Low"
+        - "Medium"
+        - "High"
+    validations:
+      required: true
+  - type: input
+    id: team
+    attributes:
+      label: "Ваша команда"
+      placeholder: "Название команды-заявителя"
+    validations:
+      required: true
+  - type: upload
+    id: attachments
+    attributes:
+      label: "Прикрепить файл (опционально)"
+      description: "Если вопрос связан с конкретным файлом или скриншотом, приложите его здесь."
+    validations:
+      required: false
