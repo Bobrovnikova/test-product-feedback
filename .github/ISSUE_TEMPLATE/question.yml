@@ -1,12 +1,12 @@
 name: "Question"
 description: "Задать вопрос по работе продукта"
 title: "[Question]: "
-labels: ["question", "triage"]
+labels: ["question"]
 body:
   - type: markdown
     attributes:
       value: |
-        **Важно**: Если ваш вопрос не требует погружения в код или данные, пожалуйста, сначала напишите в общий чат — возможно, ответ там можно получить быстрее.
+        **Важно**: Если ваш вопрос не требует погружения в код или данные, напишите его в общий чат.
   - type: textarea
     id: question
     attributes:
@@ -32,10 +32,3 @@ body:
       placeholder: "Название команды-заявителя"
     validations:
       required: true
-  - type: upload
-    id: attachments
-    attributes:
-      label: "Прикрепить файл (опционально)"
-      description: "Если вопрос связан с конкретным файлом или скриншотом, приложите его здесь."
-    validations:
-      required: false
