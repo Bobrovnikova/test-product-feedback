@@ -1,0 +1,65 @@
+name: "Bug Report"
+description: "Сообщить об ошибке или проблеме в работе продукта"
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Пожалуйста, опишите проблему как можно точнее. Чем больше деталей, тем быстрее мы сможем её воспроизвести и исправить.
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Описание проблемы"
+      description: "Что пошло не так? Что вы ожидали увидеть?"
+      placeholder: "Например: 'Флаг зарплатника ни с чем не связан' или 'Проблема с проксированием'."
+    validations:
+      required: true
+  - type: textarea
+    id: possible-cause
+    attributes:
+      label: "Возможная причина (опционально)"
+      description: "Если у вас есть гипотеза о причине, опишите её."
+      placeholder: "Например: 'Похоже на дискриминацию редких бинарных признаков'."
+    validations:
+      required: false
+  - type: upload
+    id: attachments
+    attributes:
+      label: "Скриншоты или файлы"
+      description: "Приложите скриншоты ошибки, логи или другие файлы, которые помогут понять суть проблемы."
+    validations:
+      required: false
+  - type: input
+    id: port
+    attributes:
+      label: "Порт"
+      description: "На каком порту запускается сервис/приложение?"
+      placeholder: "Например: 8080"
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "Приоритет"
+      options:
+        - "Low"
+        - "Medium"
+        - "High"
+        - "Critical"
+    validations:
+      required: true
+  - type: input
+    id: team
+    attributes:
+      label: "Ваша команда"
+      placeholder: "Название команды-заявителя"
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: "Предполагаемое решение (опционально)"
+      description: "Если у вас есть идея, как это можно исправить, опишите её."
+    validations:
+      required: false
