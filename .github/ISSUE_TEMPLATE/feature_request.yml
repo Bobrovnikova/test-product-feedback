@@ -1,12 +1,11 @@
 name: "Feature Request"
 description: "Предложить новую функциональность или улучшение"
-title: "[Feature]: "
-labels: ["feature-request", "triage"]
+title: "[Feature]: 
 body:
   - type: markdown
     attributes:
       value: |
-        Спасибо за предложение! Чем подробнее вы опишете контекст, тем быстрее мы сможем оценить запрос.
+        Спасибо за предложение!
   - type: textarea
     id: problem
     attributes:
@@ -20,15 +19,15 @@ body:
     attributes:
       label: "Предлагаемое решение"
       description: "Опишите, как должна работать новая функция."
-      placeholder: "Было бы удобно, если бы..."
+      placeholder: "Было бы удобно, если..."
     validations:
       required: true
   - type: textarea
     id: example
     attributes:
-      label: "Пример на наших данных (опционально)"
+      label: "Пример на наших данных"
       description: "Если есть конкретный пример из вашей практики, который иллюстрирует проблему или пользу от решения, опишите его здесь."
-      placeholder: "Например, при обработке данных за Q3 мы столкнулись с..."
+      placeholder: "Например, при обработке таких-то данных мы столкнулись с..."
     validations:
       required: false
   - type: dropdown
