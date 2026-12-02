@@ -1,6 +1,6 @@
 name: "Feature Request"
 description: "Предложить новую функциональность или улучшение"
-title: "[Feature]: 
+title: "[Feature]: "
 body:
   - type: markdown
     attributes:
