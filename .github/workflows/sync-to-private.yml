@@ -1,0 +1,22 @@
+name: Sync issue to private repo
+
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create issue in private repository
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.SYNC_PAT }} # Токен, созданный на Шаге 4
+          script: |
+            const issue = context.payload.issue;
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: 'test-product-internal',
+              title: `[Synced] ${issue.title}`,
+              body: `**Источник:** ${issue.html_url}\n\n---\n\n${issue.body}`,
+            });
