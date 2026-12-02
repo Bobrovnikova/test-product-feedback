@@ -1,7 +1,7 @@
 name: "Bug Report"
 description: "Сообщить об ошибке или проблеме в работе продукта"
-title: "[Bug]: "
-labels: ["bug", "triage"]
+title: ""
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
@@ -18,9 +18,16 @@ body:
   - type: textarea
     id: possible-cause
     attributes:
-      label: "Возможная причина (опционально)"
+      label: "Возможная причина"
       description: "Если у вас есть гипотеза о причине, опишите её."
       placeholder: "Например: 'Похоже на дискриминацию редких бинарных признаков'."
+    validations:
+      required: false
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: "Предполагаемое решение (опционально)"
+      description: "Если у вас есть идея, как это можно исправить, опишите её."
     validations:
       required: false
   - type: upload
@@ -56,10 +63,3 @@ body:
       placeholder: "Название команды-заявителя"
     validations:
       required: true
-  - type: textarea
-    id: proposed-solution
-    attributes:
-      label: "Предполагаемое решение (опционально)"
-      description: "Если у вас есть идея, как это можно исправить, опишите её."
-    validations:
-      required: false
