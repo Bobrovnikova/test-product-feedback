@@ -26,7 +26,7 @@ body:
   - type: textarea
     id: proposed-solution
     attributes:
-      label: "Предполагаемое решение (опционально)"
+      label: "Предполагаемое решение"
       description: "Если у вас есть идея, как это можно исправить, опишите её."
     validations:
       required: false
