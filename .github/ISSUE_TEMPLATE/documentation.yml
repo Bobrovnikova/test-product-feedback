@@ -3,10 +3,6 @@ description: "Сообщить о проблеме или непонятном �
 title: "[Docs]: "
 labels: ["documentation"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-       Укажите, что именно вызвало затруднение, и мы постараемся это исправить.
   - type: textarea
     id: what-is-unclear
     attributes:
