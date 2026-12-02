@@ -1,0 +1,51 @@
+name: "Feature Request"
+description: "Предложить новую функциональность или улучшение"
+title: "[Feature]: "
+labels: ["feature-request", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за предложение! Чем подробнее вы опишете контекст, тем быстрее мы сможем оценить запрос.
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Какую проблему это решает?"
+      description: "Опишите боль или неудобство, с которым вы столкнулись."
+      placeholder: "Например, сейчас, чтобы сделать X, приходится выполнять 5 лишних действий..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Предлагаемое решение"
+      description: "Опишите, как должна работать новая функция."
+      placeholder: "Было бы удобно, если бы..."
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: "Пример на наших данных (опционально)"
+      description: "Если есть конкретный пример из вашей практики, который иллюстрирует проблему или пользу от решения, опишите его здесь."
+      placeholder: "Например, при обработке данных за Q3 мы столкнулись с..."
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "Приоритет для вас"
+      options:
+        - "Low — было бы неплохо"
+        - "Medium — заметно улучшит работу"
+        - "High — блокирует важные процессы"
+        - "Critical — без этого невозможно работать"
+    validations:
+      required: true
+  - type: input
+    id: team
+    attributes:
+      label: "Ваша команда"
+      placeholder: "Название команды-заявителя"
+    validations:
+      required: true
