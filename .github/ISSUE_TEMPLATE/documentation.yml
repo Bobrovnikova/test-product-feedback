@@ -1,0 +1,56 @@
+name: "Documentation Issue"
+description: "Сообщить о проблеме или непонятном месте в документации"
+title: "[Docs]: "
+labels: ["documentation", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Помогите нам сделать документацию лучше. Укажите, что именно вызвало затруднение, и мы постараемся это исправить.
+  - type: textarea
+    id: what-is-unclear
+    attributes:
+      label: "Что именно непонятно?"
+      description: "Опишите своими словами, что вызвало затруднение. Можно вставить ссылку на раздел документации или приложить скриншот."
+      placeholder: "Например: 'Непонятно, в какой команде запускать скрипт проксирования' или 'В этой инструкции (ссылка) добавьте описание данных на примере: за какие месяцы должны быть признаки, тритмент и таргет в каждой строке'."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Шаги, после которых стало непонятно (опционально)"
+      description: "Опишите последовательность действий, которая привела к затруднению."
+      placeholder: "1. Открыл инструкцию... 2. Дошел до шага... 3. Не понял, что делать дальше."
+    validations:
+      required: false
+  - type: textarea
+    id: format-suggestion
+    attributes:
+      label: "Предложение по формату (опционально)"
+      description: "В каком виде вам было бы удобнее увидеть объяснение? Например: таблица, пример, пошаговая инструкция."
+    validations:
+      required: false
+  - type: checkboxes
+    id: resolved
+    attributes:
+      label: "Удалось ли разобраться самостоятельно?"
+      options:
+        - label: "Да, я смог(ла) разобраться, но в инструкции это место всё равно стоит улучшить"
+        - label: "Нет, я до сих пор не знаю, что делать"
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "Приоритет"
+      options:
+        - "Low"
+        - "Medium"
+        - "High"
+    validations:
+      required: true
+  - type: input
+    id: team
+    attributes:
+      label: "Ваша команда"
+      placeholder: "Название команды-заявителя"
+    validations:
+      required: true
