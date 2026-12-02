@@ -41,7 +41,7 @@ body:
     id: port
     attributes:
       label: "Порт"
-      description: "На каком порту запускается сервис/приложение?"
+      description: "На каком порту вы запускаете causal lab?"
       placeholder: "Например: 8080"
     validations:
       required: false
